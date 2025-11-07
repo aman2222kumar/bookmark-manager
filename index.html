@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookmark Manager</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔖 Bookmark Manager</h1>
+
+    <form id="bookmarkForm">
+      <input type="text" id="title" placeholder="Website Title" required />
+      <input type="url" id="url" placeholder="Website URL" required />
+      <button type="submit" id="submitBtn">Add Bookmark</button>
+    </form>
+
+    <div id="bookmarkList"></div>
+  </div>
+ <script src="config.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
